@@ -1,31 +1,24 @@
-### Hi there 👋
+# Olá, eu sou o Eder 👋
 
-**eder-santana/eder-santana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Especialista em pultrusão em fibra de vidro e líder de produção, construindo a **INNOVA FIBRA** — inovação em compósitos pultrudados.
 
-Here are some ideas to get you started:
+Minha trajetória foi feita no chão de fábrica: malharia (máquina de calandra), máquina de pultrusão, liderança de produção e implantação de linha de montagem. Aprendi cada processo na prática, com ajuste fino feito à mão — e hoje transformo esse conhecimento em tecnologia.
 
-- 🔭 Não estou trabalhando no momento ...
-- 🌱 Estou estudando Android Studio ...
-- 🌱 Complemento dos estudos kotlin e java ...
+## O que estou construindo
 
+- **Sistema de Logística e Aterramento** — aplicativo Android (Kotlin + Jetpack Compose) com login seguro e dados na nuvem (Firebase), desenhado por quem conhece o almoxarifado e a produção por dentro: rota de coleta, leitura de QR Code e rastreabilidade de ponta a ponta.
+- **Consultoria em pultrusão** — diagnóstico e solução dos problemas que tiram o sono de quem produz tubo pultrudado.
 
-<div align="center">
-<a href="https://github.com/eder-santana">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=eder-santana&show_icons=true&theme=dracula&include_all_commits
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eder-santana&layout=compact&langs_count=7&theme=dra
-</div>
-<div style="display: inline_block"><br>
-<img align="center" alt="Dev-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/ja
-<img align="center" alt="Dev-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/ty
-<img align="center" alt="Dev-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/reac
-<img align="center" alt="Dev-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5
-<img align="center" alt="Dev-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-o
-</div>
-##
-<div>
-<a href="https://www.youtube.com/channel/UC44Y7HUcjOu200dbBYjSjjQ" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?s
-<a href="AQUI VAI O LINK DO INSTAGRAM" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&log
-<a href = "mailto:devbatistacontato@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoCo
-<a href="AQUI VAI O LINK DO LINKEDIM" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=
-![Snake animation](https://github.com/DevBatista1/DevBatista1/blob/output/github-contribution-grid-snake.svg)
-</div>
+## Estudando
+
+- Android Studio, Kotlin e Firebase
+- Back-end e segurança da informação
+- Front-end
+
+## Contato
+
+- E-mail profissional: eder.innovafibra@gmail.com
+- Instagram: @eder.sanntanna
+- TikTok: @ederjgsantana
+
+> Constância é a chave. 🔑
